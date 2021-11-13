@@ -50,6 +50,11 @@ Platform|Android
 Programming Language|C#
 
 # 3. Technical Feature
+## 3.1 Unlock Level
+
+## 3.2 Score/Star
+
+## 3.3 Informasi Gambar
 
 # 4. Technical Design
 ## 4.1 Class Diagram
