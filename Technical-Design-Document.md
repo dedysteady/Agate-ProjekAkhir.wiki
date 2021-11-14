@@ -4,9 +4,9 @@ Technical Design Document merupakan dokumentasi dari spesifikasi/blueprint dari 
 **Time**|**Version**|**Author**|**Changes**
 :-----:|:-----:|:-----:|:-----:
 12/11/2021|0.0|Dedy Setiadi <br> Daffa Shidqi|Initial Document
-12/11/2021|0.1| |
-02/10/2021|0.2| |
-03/10/2021|0.3| |
+-|0.x| |
+-|0.x| |
+-|0.x| |
 
 # Table of content
 # 1. Introduction
