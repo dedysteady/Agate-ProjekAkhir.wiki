@@ -4,8 +4,8 @@ Technical Design Document merupakan dokumentasi dari spesifikasi/blueprint dari 
 **Time**|**Version**|**Author**|**Changes**
 :-----:|:-----:|:-----:|:-----:
 12/11/2021|0.0|Dedy Setiadi <br> Daffa Shidqi|Initial Document
--|0.x| |
--|0.x| |
+28/11/2021|0.x|Dedy & Daffa |Push Github Sliding & Jigsaw
+29/11/2021|0.x|Dedy |Add Flowchart (TDD)
 -|0.x| |
 
 # Table of content
@@ -57,10 +57,13 @@ Programming Language|C#
 ## 3.3 Informasi Gambar
 
 # 4. Technical Design
-## 4.1 Class Diagram
+## 4.1 Flowchart
 
 
-## 4.2 Activity Diagram
+## 4.2 Class Diagram
+
+
+## 4.3 Activity Diagram
 
 
 # 5. Administrative Data
