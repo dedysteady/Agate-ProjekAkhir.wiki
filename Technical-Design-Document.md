@@ -58,7 +58,7 @@ Programming Language|C#
 
 # 4. Technical Design
 ## 4.1 Flowchart
-
+![](https://user-images.githubusercontent.com/45990233/143913710-884f3eb4-5e56-4f27-b839-26d051bdf274.png)
 
 ## 4.2 Class Diagram
 
