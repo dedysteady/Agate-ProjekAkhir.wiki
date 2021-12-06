@@ -4,9 +4,11 @@ Technical Design Document merupakan dokumentasi dari spesifikasi/blueprint dari 
 **Time**|**Version**|**Author**|**Changes**
 :-----:|:-----:|:-----:|:-----:
 12/11/2021|0.0|Dedy Setiadi <br> Daffa Shidqi|Initial Document
-28/11/2021|0.x|Dedy & Daffa |Push Github Sliding & Jigsaw
-29/11/2021|0.x|Dedy |Add Flowchart (TDD)
--|0.x| |
+28/11/2021|0.1|Dedy & Daffa |Push Github Sliding & Jigsaw
+01/12/2021|0.2|Daffa |Finish Gameplay Jigsaw
+01/12/2021|0.3|Dedy |Finish Gameplay Sliding
+05/12/2021|0.4|Daffa |Merge 2 gameplay
+06/12/2021|0.5|Dedy |Update TDD (Technical Feature)
 
 # Table of content
 # 1. Introduction
@@ -19,7 +21,9 @@ Permainan ini menargetkan pemain yang suka game teka-teki dan hanya bermain di s
 Fitur-fitur yang ada dalam permainan ini :
 - Unlock Level
 - Score/Star
-- Informasi Gambar
+- Hint
+- Spin
+- Shop
 
 # 2. Technical Overview
 ## 2.1 Target System Requirements
@@ -29,8 +33,9 @@ Fitur-fitur yang ada dalam permainan ini :
 ## 2.2 Tools Used
 **Users**|**Tools**|**Use**
 :-----:|:-----:|:-----:
-Programmer|Unity|2018.3.3f
-Programmer|Sublime|Build 4107
+Programmer|Unity|2019.4.7f1 & 2020.3.
+Programmer|Sublime |Build 4107
+Programmer|Microsoft Visual Studio|2019.16.8
 
 ## 2.3 Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine.
@@ -54,7 +59,6 @@ Programming Language|C#
 
 ## 3.2 Score/Star
 
-## 3.3 Informasi Gambar
 
 # 4. Technical Design
 ## 4.1 Flowchart
@@ -73,4 +77,4 @@ Programming Language|C#
 
 
 # 7. Other Notes
-Game ini masih perlu diberi feature tambahan seperti menu change karakter karena dalam game hanya satu karakter saja yaitu Kirito.
+Game ini masih perlu diberi feature tambahan.
